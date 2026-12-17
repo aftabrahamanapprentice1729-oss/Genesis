@@ -1,0 +1,57 @@
+{
+    "experiment": "GEN-FRACTAL-0002",
+    "reference": "GEN-FRACTAL-0001",
+    "original_brain_seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+    ],
+    "fresh_brain_seeds": [
+        52,
+        53,
+        54,
+        55,
+        56
+    ],
+    "input_seeds": [
+        43,
+        71
+    ],
+    "stream_seeds": [
+        43,
+        83
+    ],
+    "conditions": [
+        "random",
+        "modular",
+        "fractal_exact",
+        "fractal_mild",
+        "fractal_strong"
+    ],
+    "accepted_swaps": {
+        "fractal_mild": 64,
+        "fractal_strong": 512
+    },
+    "rewiring_seed_offset": 1000,
+    "neurons": 64,
+    "synapses": 512,
+    "preserve_local_connectivity": true,
+    "preserve_per_neuron_scale_counts": true,
+    "excitatory_weight": 0.12,
+    "inhibitory_weight": -0.3,
+    "dt_ms": 1.0,
+    "stimulus_ms": 20.0,
+    "train_length": 1000,
+    "test_length": 500,
+    "lags": [
+        0,
+        1,
+        2,
+        4,
+        8
+    ],
+    "ridge": 0.05,
+    "primary_candidate": "fractal_strong"
+}

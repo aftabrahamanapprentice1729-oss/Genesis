@@ -1,0 +1,14 @@
+{
+  "status": "frozen research-preview recommendation",
+  "candidate": "AEON",
+  "brain_seed": 46,
+  "checkpoint": "checkpoints/aeon/juvenile_seed46_world47000.gcp",
+  "sha256": "70b7ec4b3e0ef8e5f34da8c86e2b8bb9dbb71425006f4fa02e8c4aa34c56e2f2",
+  "memory": "MNEMOSYNE persistent, supervised frame_first gate at 0.50",
+  "planner": "NOESIS learned mode-conditional belief, bounded open-loop; separate receding-feedback mode",
+  "matched_comparator": "Explicit context plus learned relational transition counts",
+  "experimental_optional": ["Role-free learned recurrence rank", "Active repeated sensing with abstention", "Filtered dream replay", "Support-driven initiative", "Context-banked adaptation"],
+  "benchmark": "benchmarks/gcb1/definition.json",
+  "main_run": "results/20261217-141356-197218",
+  "replicated_individuals_per_architecture": 3
+}

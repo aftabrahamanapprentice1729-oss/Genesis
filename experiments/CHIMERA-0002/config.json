@@ -1,0 +1,53 @@
+{
+    "experiment": "CHIMERA-0002",
+    "seeds": [
+        132,
+        133,
+        134,
+        135,
+        136
+    ],
+    "native_models": [
+        "EQUINOX-S63",
+        "RATE-S63"
+    ],
+    "controlled_models": [
+        "RATE64",
+        "RATE128",
+        "RATE-M128",
+        "RATE-M128_uncoupled",
+        "ROT-M128"
+    ],
+    "neurons": 64,
+    "controlled_window_ms": 20.0,
+    "native_window": "Inherited MEMORIA implementation",
+    "dt_ms": 1.0,
+    "train_length": 1400,
+    "test_length": 700,
+    "washout": 64,
+    "lags": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+    ],
+    "primary_lags": [
+        1,
+        2,
+        4,
+        8
+    ],
+    "long_lags": [
+        16,
+        32
+    ],
+    "gap_trials_per_split": 64,
+    "noise_probability": 0.1,
+    "readout_ablation": 0.25,
+    "ridge": 0.05,
+    "superiority_margin_pp": 3,
+    "minimum_positive_seeds": 4
+}

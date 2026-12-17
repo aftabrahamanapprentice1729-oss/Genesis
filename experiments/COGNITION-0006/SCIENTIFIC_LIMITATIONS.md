@@ -1,0 +1,12 @@
+# Scientific limitations
+
+- GCB-1 measures defined tasks with discrete event roles, explicit goal interfaces and finite worlds. It supplies no measurement of subjective experience, consciousness or general intelligence.
+- Native frozen state contributes measurements and learned symbol/cue decoding. Stable memory, finite-state simulation, candidate search, thresholds, task objectives and offline scheduling are additional algorithms.
+- The unmarked memory rank has no evaluation-time query label or importance marker, but its training query labels and recurrence-weighted task distribution are designed. Its uniform-query degradation limits the result.
+- Repeated sensing uses known or validation-characterized channels and genuinely new samples. Missing and unanchored conditions have a known information bound. Valid semantic substitutions and noisy correlated sensors remain hard. A hard decoded symbol is passed into the new belief integrator.
+- Three independently developed checkpoints per architecture replicate the hybrid result under the same task suite. All three match equally equipped conventional controls at the reported endpoints. Data splits and repeated rows are clustered observations. No brain-population confidence interval is reported for n=3 or for ceiling scores.
+- Workbench actions and probe paths compose learned atomic transitions. Algebra drift tests a different rule family with the cognitive middle layer, while the complete native pipeline is exercised on the workbench. This does not establish zero-shot semantic transfer across unrelated sensor modalities.
+- Generated experience has no new true outcomes. Extra real trials change information as well as update count. Confidence selection alone did not establish a robust replay advantage, and its unfiltered sibling sometimes hurt.
+- The initiative trigger is a programmed rule over internal support, with closed externally supplied opportunities. Its result tied the externally timed policy with the same planner. The current policy can repeatedly query a locally uninformative cell.
+- Peak RSS is process-level, not the number of bytes consumed by a single neural memory buffer. Model file lengths are serialized sizes. Timings exclude arbitrary prior research and should not be used as a lifecycle energy claim.
+- A learned GRU and unbounded real-world interaction were outside this evaluation. The compact reservoir and conventional finite-state systems cover identifiable output mechanisms.

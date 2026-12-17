@@ -1,0 +1,248 @@
+{
+  "schema_version": "1.0",
+  "release": "GENESIS Research Preview v0.1",
+  "version": "0.1",
+  "release_id": "RELEASE-0001",
+  "authority": [
+    {
+      "path": "experiments/COGNITION-0006/preview.json",
+      "sha256": "da9cfb90fe90dafab2ccf85fc12c24685a62c9ab5b61547a8a787ea1f95a9529"
+    },
+    {
+      "path": "experiments/COGNITION-0006/MODEL_CARD.md",
+      "sha256": "f60ae48dff89ea6380ef0a23342a9aec56051640096e7571bb6abd05461298e6"
+    },
+    {
+      "path": "experiments/COGNITION-0006/BENCHMARK_CARD.md",
+      "sha256": "f618f33a39dcda15b63fae8ee38441ac6549f664aaacdebca0c6a2ca742cedfc"
+    },
+    {
+      "path": "experiments/COGNITION-0006/SCIENTIFIC_LIMITATIONS.md",
+      "sha256": "8e8c8102acb5c22228e12aa19d02536fd19e0c7e77675299cb8f2a418ef5db06"
+    },
+    {
+      "path": "experiments/COGNITION-0006/replication.json",
+      "sha256": "1f039c3e7543b973829fad238a520be96e5f9b35cf3095e2efd40c575cfa705e"
+    }
+  ],
+  "preview": {
+    "status": "frozen research-preview recommendation",
+    "candidate": "AEON",
+    "brain_seed": 46,
+    "checkpoint": "checkpoints/aeon/juvenile_seed46_world47000.gcp",
+    "sha256": "70b7ec4b3e0ef8e5f34da8c86e2b8bb9dbb71425006f4fa02e8c4aa34c56e2f2",
+    "memory": "MNEMOSYNE persistent, supervised frame_first gate at 0.50",
+    "planner": "NOESIS learned mode-conditional belief, bounded open-loop; separate receding-feedback mode",
+    "matched_comparator": "Explicit context plus learned relational transition counts",
+    "experimental_optional": [
+      "Role-free learned recurrence rank",
+      "Active repeated sensing with abstention",
+      "Filtered dream replay",
+      "Support-driven initiative",
+      "Context-banked adaptation"
+    ],
+    "benchmark": "benchmarks/gcb1/definition.json",
+    "main_run": "results/20261217-141356-197218",
+    "replicated_individuals_per_architecture": 3
+  },
+  "resolved_primary_run": "experiments/COGNITION-0006/results/20261217-141356-197218",
+  "checkpoints": [
+    {
+      "path": "checkpoints/aeon/juvenile_seed46_world47000.gcp",
+      "sha256": "70b7ec4b3e0ef8e5f34da8c86e2b8bb9dbb71425006f4fa02e8c4aa34c56e2f2",
+      "checkpoint_file": "juvenile_seed46_world47000.gcp",
+      "architecture": "AEON",
+      "brain_seed": 46
+    },
+    {
+      "path": "checkpoints/aeon_s/serial_v01_seed46_world47000.gcp",
+      "sha256": "5258e020fbb7a7b5a07390dd188cbee40251f81c0fc17267a159d21bca64a40e",
+      "checkpoint_file": "serial_v01_seed46_world47000.gcp",
+      "architecture": "AEON-S",
+      "brain_seed": 46
+    },
+    {
+      "path": "checkpoints/aeon_s2/AEON-S2-K1_seed46_world47000.gcp",
+      "sha256": "0a41d7cb7f7e502322477aa64d3d7ce2d3b900c5ae4067747532f8ed1a1b3d97",
+      "checkpoint_file": "AEON-S2-K1_seed46_world47000.gcp",
+      "architecture": "AEON-S2-K1",
+      "brain_seed": 46
+    },
+    {
+      "path": "checkpoints/aeon_s2/AEON-S2-K5_seed46_world47000.gcp",
+      "sha256": "10cb04aa1778e5e87f2110c97b7534b26786032f1a5ff56f98590c09acb9775c",
+      "checkpoint_file": "AEON-S2-K5_seed46_world47000.gcp",
+      "architecture": "AEON-S2-K5",
+      "brain_seed": 46
+    },
+    {
+      "path": "checkpoints/trinity/synapse_seed172_train1200.gcp",
+      "sha256": "6ea72e03f1ed9d85b402134854b488f74d5cd2f3dfcd6797cba60736e038c3da",
+      "checkpoint_file": "synapse_seed172_train1200.gcp",
+      "architecture": "TRINITY-S",
+      "brain_seed": 172
+    },
+    {
+      "path": "experiments/COGNITION-0006/research_checkpoints/AEON-S2-K1_seed42.gcp",
+      "sha256": "3079067cb0c12abe8fad0749c5a60659184375ab50deb6df1001bd70bb0b9708",
+      "checkpoint_file": "AEON-S2-K1_seed42.gcp",
+      "architecture": "AEON-S2-K1",
+      "brain_seed": 42
+    },
+    {
+      "path": "experiments/COGNITION-0006/research_checkpoints/AEON-S2-K1_seed43.gcp",
+      "sha256": "f7846ab763e6721c19db1ec076cb889d9cda406d0c98ac6c88d327e72dc6f707",
+      "checkpoint_file": "AEON-S2-K1_seed43.gcp",
+      "architecture": "AEON-S2-K1",
+      "brain_seed": 43
+    },
+    {
+      "path": "experiments/COGNITION-0006/research_checkpoints/AEON_seed42.gcp",
+      "sha256": "ce4e8a97948754ec8b482a180531c31790ac3ca7c9efe1d2f188321b28ec713d",
+      "checkpoint_file": "AEON_seed42.gcp",
+      "architecture": "AEON",
+      "brain_seed": 42
+    },
+    {
+      "path": "experiments/COGNITION-0006/research_checkpoints/AEON_seed43.gcp",
+      "sha256": "dcddfbe3320a3fa8535c681d1152e305a11fda29a8c31768f0cc562e6fa6cdcd",
+      "checkpoint_file": "AEON_seed43.gcp",
+      "architecture": "AEON",
+      "brain_seed": 43
+    },
+    {
+      "path": "experiments/COGNITION-0006/research_checkpoints/TRINITY-S_seed173.gcp",
+      "sha256": "1fc9dc79371ef1a3a3d2d31bfc19b4ac69c08c2285e7fe318bb874cca10f8b35",
+      "checkpoint_file": "TRINITY-S_seed173.gcp",
+      "architecture": "TRINITY-S",
+      "brain_seed": 173
+    },
+    {
+      "path": "experiments/COGNITION-0006/research_checkpoints/TRINITY-S_seed174.gcp",
+      "sha256": "f991f526811c983b479b1c2228a2fd405ca5c08a2ac95aa08a1ee85823fe0635",
+      "checkpoint_file": "TRINITY-S_seed174.gcp",
+      "architecture": "TRINITY-S",
+      "brain_seed": 174
+    }
+  ],
+  "candidates": [
+    "AEON",
+    "TRINITY-S",
+    "AEON-S2-K1"
+  ],
+  "dependencies": {
+    "Python": "3.14.10",
+    "NumPy": "2.5.5"
+  },
+  "benchmark": {
+    "path": "benchmarks/gcb1/definition.json",
+    "sha256": "ddb090b987ec062f9278492175d612b0bc4aefef6fa091e2b3ad312ec645f294"
+  },
+  "benchmark_implementation": [
+    {
+      "path": "benchmarks/gcb1/suite.py",
+      "sha256": "44bbfbb539d4060b6af73c49f393ad02e13d766d0cc09adfe2fa8e245d1be80c"
+    },
+    {
+      "path": "benchmarks/gcb1/tasks.py",
+      "sha256": "c7d1aba0db095bd29e33f87546a58b2b0fb65c411c15b32c72ba6bc4ead76d84"
+    }
+  ],
+  "experiments": [
+    "COGNITION-0001",
+    "COGNITION-0002",
+    "COGNITION-0003",
+    "COGNITION-0004",
+    "COGNITION-0005",
+    "COGNITION-0006"
+  ],
+  "execution": {
+    "setup": "experiments/COGNITION-0006/experiment.py Runner.setup",
+    "workbench": "experiments/COGNITION-0006/experiment.py Runner.workbench",
+    "memory": "COGNITION-0005 Pilot and EventMemory, supervised frame_first >= 0.5, persistent arm; 64 float64 coordinates, 512 payload bytes for AEON",
+    "transition": "COGNITION-0004 Pilot.solve plus src.cognition.composition.TransitionModel and imagine/select; workbench budget 72 observed transitions, two modes, 12 objects, horizon=q.depth",
+    "default_policy": "open",
+    "feedback_policy": "receding; real observations counted separately",
+    "abstention": "Optional secondary characterized-channel evidence integration. Active stop at 0.85 or 5 reads in the GCB PER task; reporting coverage threshold 0.75.",
+    "comparator": "Matched learned relational and history arms, plus reservoir with memory"
+  },
+  "experimental_exclusions": [
+    "Unmarked recurrence rank as general replacement for frame-aware gate",
+    "Dream replay as a learning advantage",
+    "Autonomous initiation as an advantage",
+    "Context-bank adaptation as an autonomous capability"
+  ],
+  "limits": [
+    "Prior-trained rank improves repeated-key retrieval, but loses to FIFO under uniform queries.",
+    "Requires repeated observations from characterized channels. Erasure and unanchored remapping force abstention.",
+    "Bounded prediction over learned transitions. All persistent hybrids tie conventional controls.",
+    "External scoring and bounded search solve familiar-format held-out compositions. Native-only models make errors.",
+    "Generated experience gives no reliable gain over matched real replay and sometimes hurts.",
+    "An internal trigger ties the external schedule using the same selector.",
+    "Context bank retains old rules with a supplied regime cue. Changed-rule accuracy requires enough new observations.",
+    "CPU timings and RSS are historical run measurements. No accuracy criterion.",
+    "Conventional ties. Consciousness, subjective experience and AGI were not tested."
+  ],
+  "evidence": [
+    {
+      "path": "experiments/COGNITION-0006/results/20261217-141356-197218/decision.json",
+      "sha256": "22d1a42e38284631b2897f08ce6eb3fe754b76eca83e83b92d9ca5beda40fc9b"
+    },
+    {
+      "path": "experiments/COGNITION-0006/results/20261217-141356-197218/frozen_selection.json",
+      "sha256": "f894856e207737cddbd98d5423fd85b999bf516d0579663cc280f6e62dff945e"
+    },
+    {
+      "path": "experiments/COGNITION-0006/results/20261217-141356-197218/benchmark_scores.csv",
+      "sha256": "87319e05873abebe8dc1595c809b0b705d05f2fc14b654d255b27c4bca3d2e2a"
+    },
+    {
+      "path": "experiments/COGNITION-0006/results/20261217-141600-548886/decision.json",
+      "sha256": "41fa384e6f2bbacd2bdb2a52857c38f2284cdded75f55b76a34e9076f3f37e54"
+    },
+    {
+      "path": "experiments/COGNITION-0006/results/20261217-141600-548886/frozen_selection.json",
+      "sha256": "cdfe212cae0b2275709106dec0ff6b21e8a1561d7b273575e93c5a21cfb9aa37"
+    },
+    {
+      "path": "experiments/COGNITION-0006/results/20261217-141600-548886/benchmark_scores.csv",
+      "sha256": "bd5013c757492591560155bb9a1bc34d5d9be46e887aad89056a55d9fd8e8dde"
+    },
+    {
+      "path": "experiments/COGNITION-0006/results/20261217-141600-577556/decision.json",
+      "sha256": "d85ee890f1b0adb50eb869a6338790c6a1cc9af8d771b598ecbf61fd35cb3797"
+    },
+    {
+      "path": "experiments/COGNITION-0006/results/20261217-141600-577556/frozen_selection.json",
+      "sha256": "e7721ac4bd6556faa0fc02616e4d39c33000cd598a648c1e1bdb2a9bf1d1860c"
+    },
+    {
+      "path": "experiments/COGNITION-0006/results/20261217-141600-577556/benchmark_scores.csv",
+      "sha256": "7d551e04c546c7d92d457440184c22ebb8777acfa42809691f2ee73e512b762d"
+    },
+    {
+      "path": "experiments/COGNITION-0006/results/replication-v1/replication.csv",
+      "sha256": "3faa298bc502dbb61b083de01f0fb2c2f8f86d826fdd58990e29e97d50222b8a"
+    },
+    {
+      "path": "experiments/COGNITION-0006/results/replication-v1/replication_summary.csv",
+      "sha256": "2ae5f795a0b709fa8413d90525c167d996a41c68304d57eb4b74b54bbdf73c2a"
+    }
+  ],
+  "reproduction_commands": [
+    "export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1",
+    ".venv/bin/python experiments/COGNITION-0006/reference.py experiments/COGNITION-0006/results/reference-rerun",
+    ".venv/bin/python experiments/COGNITION-0006/experiment.py",
+    ".venv/bin/python experiments/COGNITION-0006/develop.py",
+    ".venv/bin/python experiments/COGNITION-0006/experiment.py --checkpoint-manifest experiments/COGNITION-0006/research_checkpoints/additional-1.json",
+    ".venv/bin/python experiments/COGNITION-0006/experiment.py --checkpoint-manifest experiments/COGNITION-0006/research_checkpoints/additional-2.json",
+    ".venv/bin/python experiments/COGNITION-0006/closeout.py experiments/COGNITION-0006/results/replication-rerun NEW_ORIGINAL_RUN NEW_COHORT_1_RUN NEW_COHORT_2_RUN",
+    ".venv/bin/python experiments/COGNITION-0006/stress.py experiments/COGNITION-0006/results/secondary-rerun",
+    "export GENESIS_GCB_RUN=experiments/COGNITION-0006/results/20261217-141356-197218",
+    "export GENESIS_MNEMOSYNE_RUN=experiments/COGNITION-0005/results/20261217-133712-041326",
+    "export GENESIS_NOESIS_RUN=experiments/COGNITION-0004/results/20261217-025841-378845",
+    "export GENESIS_SOPHIA_RUN=experiments/COGNITION-0003/results/20261217-015723-704890",
+    "export GENESIS_COGNITION_0002_RUN=experiments/COGNITION-0002/results/20261217-004836-151199",
+    ".venv/bin/python -m unittest discover -s tests -p 'test_cognition_*.py' -v"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+    "experiment": "PREDICTION-0001",
+    "architecture": "TRINITY-v0.1",
+    "chronos_implementation": "CHIMERA-0002 ROT-M128",
+    "seeds": [
+        142,
+        143,
+        144,
+        145,
+        146
+    ],
+    "tasks": [
+        "transition",
+        "delayed",
+        "nonlinear"
+    ],
+    "models": {
+        "CHRONOS": [
+            "C"
+        ],
+        "EQUINOX": [
+            "E"
+        ],
+        "RATE-S63": [
+            "R"
+        ],
+        "CE": [
+            "C",
+            "E"
+        ],
+        "CR": [
+            "C",
+            "R"
+        ],
+        "ER": [
+            "E",
+            "R"
+        ],
+        "TRINITY": [
+            "C",
+            "E",
+            "R"
+        ],
+        "TRINITY_no_memory": [
+            "C",
+            "E",
+            "R0"
+        ],
+        "RATE_no_memory": [
+            "R0"
+        ],
+        "HISTORY": [
+            "H"
+        ],
+        "HISTORY-NL": [
+            "HN"
+        ]
+    },
+    "neurons_per_branch": 64,
+    "train_trials": 600,
+    "test_trials": 300,
+    "rule_change_at": 150,
+    "noise_probability": 0.15,
+    "primary_decoder_budget": 128,
+    "ridge": 0.05,
+    "online_alpha": 0.2,
+    "memory_match_tolerance": 0.125,
+    "retrieval_steps": 4,
+    "cue_gain": 0.35,
+    "memory_learning": "two-encounter consolidation during familiarization only",
+    "superiority_margin_pp": 3,
+    "minimum_positive_seeds": 4
+}

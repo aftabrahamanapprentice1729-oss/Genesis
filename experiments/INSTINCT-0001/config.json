@@ -1,0 +1,44 @@
+{
+    "experiment": "INSTINCT-0001",
+    "brain_seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+    ],
+    "world_seeds": [
+        47000,
+        47001,
+        47002,
+        47003,
+        47004,
+        47005,
+        47006,
+        47007,
+        47008,
+        47009
+    ],
+    "juvenile_steps": 600,
+    "adult_steps": 300,
+    "learning_rate": 0.1,
+    "discount": 0.95,
+    "fixed_temperature": 0.1,
+    "hunger_tau": 10.0,
+    "minimum_temperature": 0.05,
+    "maximum_temperature": 0.15,
+    "environments": {
+        "normal": 18.0,
+        "stress": 12.0
+    },
+    "conditions": [
+        "fixed",
+        "hunger",
+        "reverse",
+        "yoked",
+        "untrained",
+        "greedy"
+    ],
+    "reward": "clipped_energy_change",
+    "reference": "EDEN-0005C"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "GENESIS Cognition Benchmark v1.0",
+  "id": "GCB-1",
+  "development_seeds": [96101, 96102],
+  "validation_seeds": [96201, 96202],
+  "evaluation_seeds": [96301, 96302],
+  "memory_cases_per_seed": 96,
+  "perception_cases_per_seed": 96,
+  "algebra_cases_per_seed": 36,
+  "memory_capacity": 4,
+  "replay_updates": 24,
+  "initiative_opportunities": 24,
+  "initiative_limit": 12,
+  "initiative_trigger_support": 20,
+  "initiative_comparison_seed_offset": 7000,
+  "workbenches": [
+    {"world_seed": 94021, "training_seed": 94121, "fixture_seed": 94221, "validation_seed": 94321, "dream_seed": 94421},
+    {"world_seed": 94032, "training_seed": 94132, "fixture_seed": 94232, "validation_seed": 94332, "dream_seed": 94432}
+  ],
+  "acceptance": {
+    "memory_min": 0.65,
+    "perception_medium_min": 0.70,
+    "imagination_endpoint_min": 0.75,
+    "thinking_unseen_min": 0.75,
+    "dream_gain_over_real_replay": 0.05,
+    "initiative_gain_over_periodic": 0.05,
+    "adaptation_new_min": 0.75,
+    "adaptation_old_min": 0.75
+  },
+  "primary_reference": "Learned graph/explicit memory plus frozen GENESIS encoders where applicable",
+  "confirmatory_policy": "Train on development seeds, select on validation, freeze, score fixed evaluation seeds once. Historical replays are separate.",
+  "budget_seconds": 900
+}

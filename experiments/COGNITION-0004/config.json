@@ -1,0 +1,65 @@
+{
+  "experiment": "COGNITION-0004",
+  "budget_seconds": 240,
+  "task_splits": [
+    {
+      "world_seed": 94001,
+      "training_seed": 94101,
+      "fixture_seed": 94201,
+      "validation_seed": 94301,
+      "dream_seed": 94401
+    },
+    {
+      "world_seed": 94004,
+      "training_seed": 94104,
+      "fixture_seed": 94204,
+      "validation_seed": 94304,
+      "dream_seed": 94404
+    }
+  ],
+  "trusted_checkpoints": {
+    "TRINITY": {
+      "sha256": "6ea72e03f1ed9d85b402134854b488f74d5cd2f3dfcd6797cba60736e038c3da",
+      "brain_seed": 172
+    },
+    "AEON": {
+      "sha256": "70b7ec4b3e0ef8e5f34da8c86e2b8bb9dbb71425006f4fa02e8c4aa34c56e2f2",
+      "brain_seed": 46,
+      "development_world_seed": 47000
+    },
+    "AEON-S2-K1": {
+      "sha256": "0a41d7cb7f7e502322477aa64d3d7ce2d3b900c5ae4067747532f8ed1a1b3d97",
+      "brain_seed": 46,
+      "development_world_seed": 47000
+    }
+  },
+  "sensory_permutation_seed": 701,
+  "compositions_per_depth": 3,
+  "delays": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "world_budgets": [
+    24,
+    48,
+    72
+  ],
+  "corruption_rate": 0.2,
+  "validation_plans": 32,
+  "offline_base_transitions": 24,
+  "offline_additional_transitions": 24,
+  "milestones": {
+    "recall_min": 0.65,
+    "history_margin": 0.15,
+    "inference_unseen_min": 0.65,
+    "unseen_success_min": 0.65,
+    "generalization_gap_max": 0.25,
+    "planning_greedy_margin": 0.1,
+    "switch_pair_min": 0.7,
+    "robustness_drop_max": 0.2,
+    "association_corruption_margin": 0.05,
+    "dream_margin": 0.05
+  }
+}

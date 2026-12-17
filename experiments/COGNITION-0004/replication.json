@@ -1,0 +1,25 @@
+{
+  "experiment": "COGNITION-0004",
+  "status": "deferred_pending_balanced_independent_checkpoint_roster",
+  "reference": "config.json",
+  "candidate_variants": {
+    "TRINITY-S": {"reference_brain_seed": 172, "additional_brain_seeds": [173, 174], "development": "Canonical 1200-event SYNAPSE calibration", "additional_artifacts": []},
+    "AEON": {"reference_brain_seed": 46, "additional_brain_seeds": [42, 43], "development": "Original parallel juvenile regimen, world 47000", "additional_artifacts": [],
+      "historical_duplicates_and_alternates": "experiments/DREAM-0003/results/diagnostic_replay_20261211-150606-970258/"},
+    "AEON-S2-K1": {"reference_brain_seed": 46, "additional_brain_seeds": [42, 43], "development": "Original serial K1 juvenile regimen, world 47000", "additional_artifacts": []}
+  },
+  "independent_individuals_per_candidate": 3,
+  "new_task_splits": [
+    {"world_seed": 94008, "training_seed": 94108, "fixture_seed": 94208, "validation_seed": 94308, "dream_seed": 94408},
+    {"world_seed": 94019, "training_seed": 94119, "fixture_seed": 94219, "validation_seed": 94319, "dream_seed": 94419},
+    {"world_seed": 94021, "training_seed": 94121, "fixture_seed": 94221, "validation_seed": 94321, "dream_seed": 94421}
+  ],
+  "primary_comparisons": [
+    "Native versus reset and shuffled histories on opposite-action pairs at each delay",
+    "Continuous native cue read versus its optional external cue-time store",
+    "Unseen-composition open-loop success and fixed-action inference versus explicit history and the learned relational graph",
+    "Generated versus real replay, matched additional real experience and shuffled replay"
+  ],
+  "admission": "Require independently seeded checkpoints with locally trusted provenance, matching native routing, comparable developmental regimen and pinned SHA-256. Do not substitute K5 for K1 or treat an altered developmental run at seed 46 as a new matched individual.",
+  "analysis_unit": "Checkpoint individual. Pair scenario groups within each world and cross worlds and checkpoints in the analysis."
+}

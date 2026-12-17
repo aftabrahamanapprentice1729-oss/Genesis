@@ -1,0 +1,79 @@
+{
+  "experiment": "COGNITION-0003",
+  "budget_seconds": 180,
+  "horizons": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "task_splits": [
+    {
+      "training_seed": 82001,
+      "scenario_seed": 82101,
+      "calibration_seed": 83011,
+      "tuning_seed": 83021,
+      "intervention_seed": 83031
+    },
+    {
+      "training_seed": 82002,
+      "scenario_seed": 82102,
+      "calibration_seed": 83012,
+      "tuning_seed": 83022,
+      "intervention_seed": 83032
+    }
+  ],
+  "sensory_permutation_seed": 701,
+  "training_episodes": 12,
+  "training_symbols_per_episode": 27,
+  "paired_groups_per_condition": 3,
+  "basic_scenarios_per_stratum": 2,
+  "trusted_checkpoints": {
+    "TRINITY": {
+      "sha256": "6ea72e03f1ed9d85b402134854b488f74d5cd2f3dfcd6797cba60736e038c3da",
+      "brain_seed": 172
+    },
+    "AEON": {
+      "sha256": "70b7ec4b3e0ef8e5f34da8c86e2b8bb9dbb71425006f4fa02e8c4aa34c56e2f2",
+      "brain_seed": 46,
+      "development_world_seed": 47000
+    },
+    "AEON-S2-K1": {
+      "sha256": "0a41d7cb7f7e502322477aa64d3d7ce2d3b900c5ae4067747532f8ed1a1b3d97",
+      "brain_seed": 46,
+      "development_world_seed": 47000
+    }
+  },
+  "experience_budgets": [
+    72,
+    144,
+    288,
+    576
+  ],
+  "comparison_width": 16,
+  "calibration_prompts": 24,
+  "calibration_plans_per_prompt": 12,
+  "tuning_prompts": 16,
+  "uncertainty_penalties": [
+    0.0,
+    0.15,
+    0.35
+  ],
+  "action_costs": [
+    0.0,
+    0.02,
+    0.06
+  ],
+  "tuning_horizons": [
+    2,
+    4,
+    8
+  ],
+  "diagnostic_search_caps": [
+    2,
+    6,
+    30,
+    126,
+    510
+  ]
+}

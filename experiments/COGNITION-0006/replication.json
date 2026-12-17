@@ -1,0 +1,14 @@
+{
+  "world_seed": 47000,
+  "train_events_trinity": 1200,
+  "juvenile_steps": 600,
+  "seconds_per_checkpoint": 100,
+  "total_development_seconds": 520,
+  "cohorts": {
+    "additional-1": {"TRINITY-S": 173, "AEON": 42, "AEON-S2-K1": 42},
+    "additional-2": {"TRINITY-S": 174, "AEON": 43, "AEON-S2-K1": 43}
+  },
+  "evaluation": "Frozen GCB-1 definition.json on identical task splits; no benchmark feedback enters checkpoint development.",
+  "lineage": "Canonical SYNAPSE; validated AEON juvenile regimen; CHIMERA-0003B K1 juvenile regimen.",
+  "output_location": "experiments/COGNITION-0006/research_checkpoints/"
+}

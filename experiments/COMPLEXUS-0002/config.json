@@ -1,0 +1,247 @@
+{
+    "experiment": "COMPLEXUS-0002",
+    "seeds": [
+        82,
+        83,
+        84,
+        85,
+        86
+    ],
+    "experiences": [
+        [
+            131,
+            141
+        ],
+        [
+            132,
+            142
+        ]
+    ],
+    "frequency_seeds": [
+        151,
+        152
+    ],
+    "conditions": {
+        "NEXUS": {
+            "kind": "lif",
+            "mu": -0.025,
+            "ratio": null,
+            "beta": 0.04,
+            "coupled": true,
+            "rotate": true,
+            "cross": false
+        },
+        "PHASE_damped": {
+            "kind": "oscillator",
+            "mu": -0.025,
+            "ratio": null,
+            "beta": 0.04,
+            "coupled": true,
+            "rotate": true,
+            "cross": false
+        },
+        "PHASE_weak_damped": {
+            "kind": "oscillator",
+            "mu": -0.0125,
+            "ratio": null,
+            "beta": 0.04,
+            "coupled": true,
+            "rotate": true,
+            "cross": false
+        },
+        "PHASE_near_zero": {
+            "kind": "oscillator",
+            "mu": -0.004,
+            "ratio": null,
+            "beta": 0.04,
+            "coupled": true,
+            "rotate": true,
+            "cross": false
+        },
+        "PHASE_zero": {
+            "kind": "oscillator",
+            "mu": 0.0,
+            "ratio": null,
+            "beta": 0.04,
+            "coupled": true,
+            "rotate": true,
+            "cross": false
+        },
+        "PHASE_weak_active": {
+            "kind": "oscillator",
+            "mu": 0.004,
+            "ratio": null,
+            "beta": 0.04,
+            "coupled": true,
+            "rotate": true,
+            "cross": false
+        },
+        "PHASE_active": {
+            "kind": "oscillator",
+            "mu": 0.008,
+            "ratio": null,
+            "beta": 0.04,
+            "coupled": true,
+            "rotate": true,
+            "cross": false
+        },
+        "CHIMERA_25": {
+            "kind": "oscillator",
+            "mu": -0.025,
+            "ratio": 0.25,
+            "beta": 0.04,
+            "coupled": true,
+            "rotate": true,
+            "cross": false
+        },
+        "CHIMERA_50": {
+            "kind": "oscillator",
+            "mu": -0.025,
+            "ratio": 0.5,
+            "beta": 0.04,
+            "coupled": true,
+            "rotate": true,
+            "cross": false
+        },
+        "CHIMERA_75": {
+            "kind": "oscillator",
+            "mu": -0.025,
+            "ratio": 0.75,
+            "beta": 0.04,
+            "coupled": true,
+            "rotate": true,
+            "cross": false
+        },
+        "PHASE_mean": {
+            "kind": "oscillator",
+            "mu": -0.0085,
+            "ratio": null,
+            "beta": 0.04,
+            "coupled": true,
+            "rotate": true,
+            "cross": false
+        },
+        "PHASE_damped_uncoupled": {
+            "kind": "oscillator",
+            "mu": -0.025,
+            "ratio": null,
+            "beta": 0.04,
+            "coupled": false,
+            "rotate": true,
+            "cross": false
+        },
+        "PHASE_active_uncoupled": {
+            "kind": "oscillator",
+            "mu": 0.008,
+            "ratio": null,
+            "beta": 0.04,
+            "coupled": false,
+            "rotate": true,
+            "cross": false
+        },
+        "CHIMERA_uncoupled": {
+            "kind": "oscillator",
+            "mu": -0.025,
+            "ratio": 0.5,
+            "beta": 0.04,
+            "coupled": false,
+            "rotate": true,
+            "cross": false
+        },
+        "LINEAR_coupled": {
+            "kind": "oscillator",
+            "mu": -0.025,
+            "ratio": null,
+            "beta": 0.0,
+            "coupled": true,
+            "rotate": true,
+            "cross": false
+        },
+        "LINEAR_uncoupled": {
+            "kind": "oscillator",
+            "mu": -0.025,
+            "ratio": null,
+            "beta": 0.0,
+            "coupled": false,
+            "rotate": true,
+            "cross": false
+        },
+        "PHASE_nonrotating": {
+            "kind": "oscillator",
+            "mu": -0.025,
+            "ratio": null,
+            "beta": 0.04,
+            "coupled": true,
+            "rotate": false,
+            "cross": false
+        },
+        "CHIMERA_X_parallel": {
+            "kind": "hybrid",
+            "mu": -0.025,
+            "ratio": 0.5,
+            "beta": 0.04,
+            "coupled": true,
+            "rotate": true,
+            "cross": false
+        },
+        "CHIMERA_X_linked": {
+            "kind": "hybrid",
+            "mu": -0.025,
+            "ratio": 0.5,
+            "beta": 0.04,
+            "coupled": true,
+            "rotate": true,
+            "cross": true
+        }
+    },
+    "units": 64,
+    "accessible_features": 128,
+    "initial_connections": 512,
+    "dt_ms": 1.0,
+    "stimulus_ms": 20,
+    "lags": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+    ],
+    "primary_lags": [
+        1,
+        2,
+        4,
+        8
+    ],
+    "washout": 32,
+    "ridge": 0.05,
+    "quiet_conditions": [
+        "NEXUS",
+        "PHASE_damped",
+        "PHASE_active",
+        "PHASE_active_uncoupled",
+        "LINEAR_uncoupled",
+        "PHASE_mean",
+        "CHIMERA_50",
+        "CHIMERA_X_parallel",
+        "CHIMERA_X_linked"
+    ],
+    "quiet_delays_ms": [
+        0,
+        40,
+        80,
+        160,
+        320,
+        640,
+        1000
+    ],
+    "train_contexts": 24,
+    "test_contexts": 12,
+    "oscillator_beta": 0.04,
+    "oscillator_coupling": 0.025,
+    "oscillator_to_lif": 0.1,
+    "lif_to_oscillator": 0.025,
+    "spike_trace_tau_ms": 20.0,
+    "recurrent_plasticity": false
+}

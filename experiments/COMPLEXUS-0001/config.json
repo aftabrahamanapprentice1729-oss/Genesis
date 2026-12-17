@@ -1,0 +1,116 @@
+{
+    "experiment": "COMPLEXUS-0001",
+    "seeds": [
+        72,
+        73,
+        74,
+        75,
+        76
+    ],
+    "experiences": [
+        [
+            111,
+            121
+        ],
+        [
+            112,
+            122
+        ]
+    ],
+    "conditions": [
+        "NEXUS",
+        "FRACTA",
+        "GEO_random",
+        "HELIX_phyllo",
+        "HELIX_log",
+        "HELIX_polar",
+        "HELIX_distance",
+        "JULIA_set",
+        "JULIA_mandelbrot",
+        "JULIA_distance",
+        "PHASE_damped",
+        "PHASE_active",
+        "PHASE_nonrotating",
+        "PHASE_uncoupled",
+        "PHASE_hybrid",
+        "PHASE_hybrid_shuffled",
+        "LIF_nonrecurrent"
+    ],
+    "neurons": 64,
+    "recurrent_connection_budget": 512,
+    "dt_ms": 1.0,
+    "stimulus_ms": 20.0,
+    "train_length": 1000,
+    "test_length": 500,
+    "washout": 32,
+    "ridge": 0.05,
+    "lags": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+    ],
+    "primary_delays": [
+        20,
+        40,
+        80,
+        160
+    ],
+    "lif_tau_m_ms": 20,
+    "lif_tau_s_ms": 20,
+    "lif_refractory_ms": 5,
+    "charge_normalization": 0.5124973964842103,
+    "swap_attempts": 6000,
+    "geometry_conditions": {
+        "GEO_random": [
+            "random",
+            0.25
+        ],
+        "HELIX_phyllo": [
+            "phyllo",
+            0.25
+        ],
+        "HELIX_log": [
+            "log",
+            0.25
+        ],
+        "HELIX_polar": [
+            "polar",
+            0.25
+        ],
+        "HELIX_distance": [
+            "phyllo",
+            0.0
+        ],
+        "JULIA_set": [
+            "julia",
+            0.25
+        ],
+        "JULIA_mandelbrot": [
+            "mandelbrot",
+            0.25
+        ],
+        "JULIA_distance": [
+            "julia",
+            0.0
+        ]
+    },
+    "noise_std_nA": 0.03,
+    "lesion_fraction": 0.1,
+    "quiet_steps": 1000,
+    "mutation_delta": 0.01,
+    "julia_c": [
+        -0.8,
+        0.156
+    ],
+    "phase_mu_damped": -0.025,
+    "phase_mu_active": 0.008,
+    "phase_nonlinearity": 0.04,
+    "phase_coupling": 0.025,
+    "phase_input_gain": 0.035,
+    "hybrid_modulation_nA": 0.025,
+    "recurrent_plasticity": false
+}

@@ -1,0 +1,29 @@
+{
+  "status": "secondary characterization outside the frozen primary scorecard",
+  "validation_seed": 96500,
+  "evaluation_seed": 96501,
+  "rates": [
+    0.0,
+    0.25,
+    0.45
+  ],
+  "max_reads": 5,
+  "stop_confidence": 0.9,
+  "abstention_confidence": 0.75,
+  "worlds": [
+    {
+      "world_seed": 94038,
+      "training_seed": 94138,
+      "fixture_seed": 94238,
+      "validation_seed": 94338,
+      "dream_seed": 94438
+    },
+    {
+      "world_seed": 94046,
+      "training_seed": 94146,
+      "fixture_seed": 94246,
+      "validation_seed": 94346,
+      "dream_seed": 94446
+    }
+  ]
+}

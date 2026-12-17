@@ -1,0 +1,28 @@
+{
+    "seeds": [
+        182,
+        183,
+        184,
+        185,
+        186
+    ],
+    "train_lives": 4,
+    "test_lives": 3,
+    "max_age": 240,
+    "seconds": 120,
+    "experiment": "EDEN-0006",
+    "models": [
+        "RANDOM",
+        "DIRECT_SARSA",
+        "TRINITY_VALUE",
+        "TRINITY_PREDICT",
+        "TRINITY_FULL"
+    ],
+    "mode": "standard",
+    "gamma": 0.95,
+    "value_alpha": 0.15,
+    "prediction_beta": 0.3,
+    "rls_forgetting": 0.995,
+    "train_epsilon": 0.2,
+    "test_epsilon": 0.05
+}

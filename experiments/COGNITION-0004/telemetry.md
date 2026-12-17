@@ -1,0 +1,20 @@
+# NOESIS trace format
+
+Version `genesis.cognition.noesis/1`. Each UTF-8 JSON file listed in the run's `decision.json` records one matched demonstration. The payload reuses the native digit-event measurements from [LOGOS](../COGNITION-0002/telemetry.md) and distinguishes learned predictions from observed execution as in [SOPHIA](../COGNITION-0003/telemetry.md).
+
+| Field | Meaning |
+|---|---|
+| `experiment`, `schema`, `world_seed`, `task_seed`, `stage`, `scenario_id`, `group_id` | Run and matched scenario identity. The dream stage uses its own task seed. |
+| `mode`, `source`, `goal`, `composition`, `full_composition_seen_in_training` | True evaluator mode, starting object, requested terminal object and composition label. The planner receives the goal and learned state estimates. The true mode and witness are documentation supplied after evaluation. |
+| `memory_delay`, `observed_prompt`, `condition` | Number of intervening semantic events and the actual tokens supplied to each method. Each event is `[role, high, low]`, with payload `4*high+low`. Roles 0–3 represent object, cue, irrelevant/filler and explicit erasure. Digits 0–3 enter the preserved LOGOS stream in that order. Object IDs are 0–11, modes and action IDs are 0–1. |
+| `training_experiences_on_witness_edges`, `evaluator_witness` | Episodes from the 72-transition experience library that exposed one or more witness edges, and the evaluator's valid chain. In the low-data dream example, the actual initial fit uses only the separate `offline_experience[].base_transitions` records. The complete held-out chain never entered the training fit. The witness is a presentation aid with privileged provenance. |
+| `native_observations` | De-duplicated real native replays keyed by architecture and association intervention. Each `temporal_prompt` uses a continuous clone. `initial_object_readout` uses a separate fresh clone and the same final event, as in the evaluation. Each semantic observation encloses three real LOGOS digit endpoints. |
+| `runs[].native` | Availability, a reference into `native_observations` and `feedback_one_event_reads`. Online runs measure each genuine feedback observation using a fresh one-event clone, just as the object decoder does. Open-loop execution delivers no observations to the planner. Non-neural methods provide an explicit unavailable reason. |
+| `runs[].cue_retrieval` | Decoded mode, two readout scores, and factual correctness. Native associative reconstruction appears separately in digit endpoint `association` measurements. |
+| `runs[].planning_calls` | Reason for selection, selected actions and all candidate action sequences at each search. Receding calls identify the committed action, the genuine resulting object, its observed token and the step prediction error. |
+| `planning_calls[].candidates[]` | Candidate `actions`, predicted modal objects, full object-score vectors, terminal goal score, terminal entropy and selection status. Learned dynamics propagate an exact finite model belief. Terminal entropy is a model estimate. Calibrated terminal scores are fitted on separate validation roots, and are null for offline arms without a validated mapping. |
+| `runs[].executed_actions`, `actual_objects`, `predicted_objects`, `prediction_error_per_step`, `success` | Actual execution and comparisons against the open-loop plan or successive committed-action predictions. |
+| `offline_experience`, `runs[].offline_training_rows` | In the dream example these contain the actual sampled trajectories, matched observed examples and offline update rows. The five trace arms show the same held-out problem before or after matched offline updates. |
+| `imagined_native_activity` | Explicit unavailable measurement. Imagination uses a learned finite state model rather than stepping a native neural network. |
+
+Native oscillator states, RATE features, associative routing and ADAM spikes are measured on the genuine checkpoint path. An unavailable spike record is distinct from a recorded window with zero spikes. Candidate futures are model outputs and should be displayed separately from the observation and execution timeline.

@@ -1,0 +1,1705 @@
+{
+  "_fractal_reference": {
+    "source": "experiments/GEN-FRACTAL-0001/experiment.py",
+    "source_sha256": "faa197574c4d7cbcda1cb78b46736afb357328ea5ff83e49ac4808cdea7dee57",
+    "symbols": [
+      "DT",
+      "E_WEIGHT",
+      "I_WEIGHT",
+      "STIMULUS_MS",
+      "make_network"
+    ],
+    "definition_spans": [
+      {
+        "name": "DT",
+        "start": 40,
+        "end": 40
+      },
+      {
+        "name": "STIMULUS_MS",
+        "start": 41,
+        "end": 41
+      },
+      {
+        "name": "E_WEIGHT",
+        "start": 61,
+        "end": 61
+      },
+      {
+        "name": "I_WEIGHT",
+        "start": 62,
+        "end": 62
+      },
+      {
+        "name": "make_network",
+        "start": 73,
+        "end": 92
+      }
+    ]
+  },
+  "_fractal_topology": {
+    "source": "experiments/GEN-FRACTAL-0002/experiment.py",
+    "source_sha256": "1b3eb5ebcefd57becf8dfd0d0db8be46df843799986cd4bff67d3fd27d095bd3",
+    "symbols": [
+      "CONDITIONS",
+      "OLD_SEEDS",
+      "SCALE_MATRIX",
+      "SWAPS",
+      "connection_scale",
+      "construct",
+      "hierarchical_rewire",
+      "scale_counts",
+      "symmetry_score"
+    ],
+    "definition_spans": [
+      {
+        "name": "OLD_SEEDS",
+        "start": 47,
+        "end": 47
+      },
+      {
+        "name": "CONDITIONS",
+        "start": 55,
+        "end": 61
+      },
+      {
+        "name": "SWAPS",
+        "start": 63,
+        "end": 66
+      },
+      {
+        "name": "connection_scale",
+        "start": 79,
+        "end": 96
+      },
+      {
+        "name": "SCALE_MATRIX",
+        "start": 99,
+        "end": 102
+      },
+      {
+        "name": "scale_counts",
+        "start": 105,
+        "end": 121
+      },
+      {
+        "name": "symmetry_score",
+        "start": 128,
+        "end": 151
+      },
+      {
+        "name": "hierarchical_rewire",
+        "start": 158,
+        "end": 303
+      },
+      {
+        "name": "construct",
+        "start": 310,
+        "end": 470
+      }
+    ]
+  },
+  "_multiscale": {
+    "source": "experiments/GEN-FRACTAL-0003/experiment.py",
+    "source_sha256": "d620a279ff4aa54ebd5f58ec6eaa4df7d95a8009098b16ae62b4d96c7bc8de67",
+    "symbols": [
+      "DT",
+      "MultiscaleNetwork",
+      "ORIGINAL_FACTORY",
+      "REFERENCE_TAU",
+      "SCALE",
+      "TIMESCALES",
+      "charge_multiplier",
+      "construct",
+      "hierarchical_timescale",
+      "ref",
+      "shuffled_timescale",
+      "split_weights",
+      "uniform_timescale"
+    ],
+    "definition_spans": [
+      {
+        "name": "ref",
+        "start": 43,
+        "end": 43
+      },
+      {
+        "name": "ORIGINAL_FACTORY",
+        "start": 45,
+        "end": 45
+      },
+      {
+        "name": "DT",
+        "start": 57,
+        "end": 57
+      },
+      {
+        "name": "REFERENCE_TAU",
+        "start": 59,
+        "end": 59
+      },
+      {
+        "name": "TIMESCALES",
+        "start": 61,
+        "end": 61
+      },
+      {
+        "name": "SCALE",
+        "start": 84,
+        "end": 84
+      },
+      {
+        "name": "charge_multiplier",
+        "start": 91,
+        "end": 101
+      },
+      {
+        "name": "split_weights",
+        "start": 104,
+        "end": 195
+      },
+      {
+        "name": "MultiscaleNetwork",
+        "start": 202,
+        "end": 285
+      },
+      {
+        "name": "uniform_timescale",
+        "start": 292,
+        "end": 296
+      },
+      {
+        "name": "hierarchical_timescale",
+        "start": 299,
+        "end": 317
+      },
+      {
+        "name": "shuffled_timescale",
+        "start": 320,
+        "end": 402
+      },
+      {
+        "name": "construct",
+        "start": 409,
+        "end": 590
+      }
+    ]
+  },
+  "_complex_geometry": {
+    "source": "experiments/COMPLEXUS-0001/experiment.py",
+    "source_sha256": "2b7a47e075b33977078ecf39db2cc6da7bf07b86bb32849e48da886783cd64d9",
+    "symbols": [
+      "CHARGE_SCALE",
+      "CONDITIONS",
+      "DT",
+      "GEOMETRIES",
+      "GOLDEN_ANGLE",
+      "JULIA_C",
+      "LAGS",
+      "PHASE_MODES",
+      "SOURCE_WEIGHTS",
+      "SWAP_ATTEMPTS",
+      "WASHOUT",
+      "construct",
+      "farthest_points",
+      "fractal2",
+      "geometry",
+      "geometry_cost",
+      "geometry_rewire",
+      "julia_cloud",
+      "make_lif",
+      "mandelbrot_cloud",
+      "phase_parameters",
+      "phase_step",
+      "ref",
+      "targets",
+      "weighted"
+    ],
+    "definition_spans": [
+      {
+        "name": "ref",
+        "start": 49,
+        "end": 49
+      },
+      {
+        "name": "fractal2",
+        "start": 50,
+        "end": 50
+      },
+      {
+        "name": "DT",
+        "start": 62,
+        "end": 62
+      },
+      {
+        "name": "WASHOUT",
+        "start": 65,
+        "end": 65
+      },
+      {
+        "name": "LAGS",
+        "start": 68,
+        "end": 68
+      },
+      {
+        "name": "SWAP_ATTEMPTS",
+        "start": 72,
+        "end": 72
+      },
+      {
+        "name": "GOLDEN_ANGLE",
+        "start": 79,
+        "end": 79
+      },
+      {
+        "name": "JULIA_C",
+        "start": 81,
+        "end": 81
+      },
+      {
+        "name": "SOURCE_WEIGHTS",
+        "start": 83,
+        "end": 87
+      },
+      {
+        "name": "CHARGE_SCALE",
+        "start": 89,
+        "end": 89
+      },
+      {
+        "name": "GEOMETRIES",
+        "start": 91,
+        "end": 100
+      },
+      {
+        "name": "PHASE_MODES",
+        "start": 110,
+        "end": 117
+      },
+      {
+        "name": "CONDITIONS",
+        "start": 119,
+        "end": 131
+      },
+      {
+        "name": "farthest_points",
+        "start": 143,
+        "end": 172
+      },
+      {
+        "name": "julia_cloud",
+        "start": 175,
+        "end": 203
+      },
+      {
+        "name": "mandelbrot_cloud",
+        "start": 206,
+        "end": 255
+      },
+      {
+        "name": "geometry",
+        "start": 258,
+        "end": 361
+      },
+      {
+        "name": "geometry_cost",
+        "start": 368,
+        "end": 386
+      },
+      {
+        "name": "geometry_rewire",
+        "start": 389,
+        "end": 532
+      },
+      {
+        "name": "weighted",
+        "start": 535,
+        "end": 540
+      },
+      {
+        "name": "construct",
+        "start": 547,
+        "end": 679
+      },
+      {
+        "name": "make_lif",
+        "start": 686,
+        "end": 697
+      },
+      {
+        "name": "phase_parameters",
+        "start": 704,
+        "end": 724
+      },
+      {
+        "name": "phase_step",
+        "start": 727,
+        "end": 761
+      },
+      {
+        "name": "targets",
+        "start": 1056,
+        "end": 1087
+      }
+    ]
+  },
+  "equinox": {
+    "source": "experiments/COMPLEXUS-0002/experiment.py",
+    "source_sha256": "b5c1eab15104def790f0b9aaf122c7c4983ecf5b8ac3d4423a6115ac347e4e7f",
+    "symbols": [
+      "BETA",
+      "Brain",
+      "COUPLING",
+      "DENOMINATOR",
+      "DT",
+      "IDS",
+      "LIF_TO_OSC",
+      "MU_ACTIVE",
+      "MU_DAMPED",
+      "N",
+      "OSC_TO_LIF",
+      "REFERENCE_CHARGE",
+      "SPECS",
+      "SPIKE_TRACE_TAU",
+      "STIMULUS_MS",
+      "balanced_subset",
+      "build_reference",
+      "condition",
+      "population",
+      "ref"
+    ],
+    "definition_spans": [
+      {
+        "name": "ref",
+        "start": 33,
+        "end": 33
+      },
+      {
+        "name": "N",
+        "start": 35,
+        "end": 35
+      },
+      {
+        "name": "IDS",
+        "start": 36,
+        "end": 36
+      },
+      {
+        "name": "DT",
+        "start": 50,
+        "end": 50
+      },
+      {
+        "name": "STIMULUS_MS",
+        "start": 51,
+        "end": 51
+      },
+      {
+        "name": "MU_ACTIVE",
+        "start": 66,
+        "end": 66
+      },
+      {
+        "name": "MU_DAMPED",
+        "start": 67,
+        "end": 67
+      },
+      {
+        "name": "BETA",
+        "start": 69,
+        "end": 69
+      },
+      {
+        "name": "COUPLING",
+        "start": 70,
+        "end": 70
+      },
+      {
+        "name": "OSC_TO_LIF",
+        "start": 72,
+        "end": 72
+      },
+      {
+        "name": "LIF_TO_OSC",
+        "start": 73,
+        "end": 73
+      },
+      {
+        "name": "SPIKE_TRACE_TAU",
+        "start": 74,
+        "end": 74
+      },
+      {
+        "name": "DENOMINATOR",
+        "start": 76,
+        "end": 79
+      },
+      {
+        "name": "REFERENCE_CHARGE",
+        "start": 84,
+        "end": 86
+      },
+      {
+        "name": "condition",
+        "start": 98,
+        "end": 116
+      },
+      {
+        "name": "SPECS",
+        "start": 119,
+        "end": 196
+      },
+      {
+        "name": "balanced_subset",
+        "start": 241,
+        "end": 264
+      },
+      {
+        "name": "population",
+        "start": 267,
+        "end": 315
+      },
+      {
+        "name": "build_reference",
+        "start": 318,
+        "end": 333
+      },
+      {
+        "name": "Brain",
+        "start": 340,
+        "end": 725
+      }
+    ]
+  },
+  "_memory_encoding": {
+    "source": "experiments/MEMORIA-0001/experiment.py",
+    "source_sha256": "8d13729f5e5a73034897b98fa724250cd845f3410cea9fda04b9c80546226490",
+    "symbols": [
+      "ARCHITECTURES",
+      "AssociativeMemory",
+      "DT",
+      "HALF_RANGE",
+      "HIGH",
+      "INTERVALS",
+      "LOW",
+      "MEMORY_GAIN",
+      "MID",
+      "N",
+      "RECALL_CYCLES",
+      "RELEASE_CYCLES",
+      "activity_code",
+      "bipolar",
+      "calibrate",
+      "expose",
+      "make_brain",
+      "pattern_pool",
+      "sensory_current",
+      "window"
+    ],
+    "definition_spans": [
+      {
+        "name": "N",
+        "start": 37,
+        "end": 37
+      },
+      {
+        "name": "ARCHITECTURES",
+        "start": 41,
+        "end": 45
+      },
+      {
+        "name": "DT",
+        "start": 60,
+        "end": 60
+      },
+      {
+        "name": "INTERVALS",
+        "start": 63,
+        "end": 63
+      },
+      {
+        "name": "RECALL_CYCLES",
+        "start": 65,
+        "end": 65
+      },
+      {
+        "name": "RELEASE_CYCLES",
+        "start": 66,
+        "end": 66
+      },
+      {
+        "name": "LOW",
+        "start": 68,
+        "end": 68
+      },
+      {
+        "name": "HIGH",
+        "start": 69,
+        "end": 69
+      },
+      {
+        "name": "MID",
+        "start": 71,
+        "end": 71
+      },
+      {
+        "name": "HALF_RANGE",
+        "start": 72,
+        "end": 72
+      },
+      {
+        "name": "MEMORY_GAIN",
+        "start": 74,
+        "end": 74
+      },
+      {
+        "name": "pattern_pool",
+        "start": 85,
+        "end": 112
+      },
+      {
+        "name": "sensory_current",
+        "start": 131,
+        "end": 133
+      },
+      {
+        "name": "make_brain",
+        "start": 140,
+        "end": 151
+      },
+      {
+        "name": "window",
+        "start": 154,
+        "end": 191
+      },
+      {
+        "name": "expose",
+        "start": 194,
+        "end": 214
+      },
+      {
+        "name": "calibrate",
+        "start": 221,
+        "end": 281
+      },
+      {
+        "name": "activity_code",
+        "start": 284,
+        "end": 298
+      },
+      {
+        "name": "bipolar",
+        "start": 301,
+        "end": 305
+      },
+      {
+        "name": "AssociativeMemory",
+        "start": 341,
+        "end": 393
+      }
+    ]
+  },
+  "_memory_rules": {
+    "source": "experiments/MEMORIA-0002/experiment.py",
+    "source_sha256": "3f1c1bddf52324a860a01969d8e4a853f6ea750e637411f307ff980ca1b39bfa",
+    "symbols": [
+      "ARCHITECTURES",
+      "DEGREES",
+      "DT",
+      "LOADS",
+      "N",
+      "RATE_TAU_MS",
+      "RateBrain",
+      "c2",
+      "calibrate",
+      "encode",
+      "make_brain",
+      "memory_checkpoints",
+      "memory_masks",
+      "plasticity_update",
+      "recall_all",
+      "related_patterns"
+    ],
+    "definition_spans": [
+      {
+        "name": "c2",
+        "start": 34,
+        "end": 34
+      },
+      {
+        "name": "N",
+        "start": 39,
+        "end": 39
+      },
+      {
+        "name": "LOADS",
+        "start": 43,
+        "end": 43
+      },
+      {
+        "name": "DEGREES",
+        "start": 45,
+        "end": 45
+      },
+      {
+        "name": "ARCHITECTURES",
+        "start": 59,
+        "end": 73
+      },
+      {
+        "name": "registry mutation",
+        "start": 78,
+        "end": 83
+      },
+      {
+        "name": "registry mutation",
+        "start": 85,
+        "end": 91
+      },
+      {
+        "name": "registry mutation",
+        "start": 93,
+        "end": 99
+      },
+      {
+        "name": "DT",
+        "start": 101,
+        "end": 101
+      },
+      {
+        "name": "RATE_TAU_MS",
+        "start": 103,
+        "end": 103
+      },
+      {
+        "name": "RateBrain",
+        "start": 132,
+        "end": 170
+      },
+      {
+        "name": "make_brain",
+        "start": 173,
+        "end": 196
+      },
+      {
+        "name": "related_patterns",
+        "start": 203,
+        "end": 262
+      },
+      {
+        "name": "memory_masks",
+        "start": 325,
+        "end": 433
+      },
+      {
+        "name": "plasticity_update",
+        "start": 440,
+        "end": 506
+      },
+      {
+        "name": "memory_checkpoints",
+        "start": 509,
+        "end": 540
+      },
+      {
+        "name": "encode",
+        "start": 547,
+        "end": 612
+      },
+      {
+        "name": "calibrate",
+        "start": 615,
+        "end": 692
+      },
+      {
+        "name": "recall_all",
+        "start": 785,
+        "end": 1002
+      }
+    ]
+  },
+  "equinox_s": {
+    "source": "experiments/MEMORIA-0003/experiment.py",
+    "source_sha256": "5aabb923114ae9475f23efdb5dc014ad09ba1b3a1ea18e1339d47d191ca8cbbf",
+    "symbols": [
+      "DT",
+      "InternalGate",
+      "N",
+      "NOVELTY_THRESHOLD",
+      "STABLE_BITS",
+      "STREAM_MEMORY_GAIN",
+      "SYSTEMS",
+      "WEIGHT_LIMIT",
+      "c2",
+      "m1",
+      "novelty_score",
+      "run_stream",
+      "update_memory"
+    ],
+    "definition_spans": [
+      {
+        "name": "m1",
+        "start": 34,
+        "end": 34
+      },
+      {
+        "name": "c2",
+        "start": 35,
+        "end": 35
+      },
+      {
+        "name": "N",
+        "start": 40,
+        "end": 40
+      },
+      {
+        "name": "DT",
+        "start": 43,
+        "end": 43
+      },
+      {
+        "name": "NOVELTY_THRESHOLD",
+        "start": 45,
+        "end": 45
+      },
+      {
+        "name": "STABLE_BITS",
+        "start": 46,
+        "end": 46
+      },
+      {
+        "name": "STREAM_MEMORY_GAIN",
+        "start": 49,
+        "end": 49
+      },
+      {
+        "name": "WEIGHT_LIMIT",
+        "start": 53,
+        "end": 53
+      },
+      {
+        "name": "SYSTEMS",
+        "start": 58,
+        "end": 62
+      },
+      {
+        "name": "novelty_score",
+        "start": 266,
+        "end": 287
+      },
+      {
+        "name": "InternalGate",
+        "start": 294,
+        "end": 333
+      },
+      {
+        "name": "update_memory",
+        "start": 340,
+        "end": 364
+      },
+      {
+        "name": "run_stream",
+        "start": 371,
+        "end": 523
+      }
+    ]
+  },
+  "chronos": {
+    "source": "experiments/CHIMERA-0002/experiment.py",
+    "source_sha256": "04a5b4bad6a072434ca77e27242f6ea0b57d9c60b90ab925ef98282b9b30caa3",
+    "symbols": [
+      "ControlledNetwork",
+      "DT",
+      "N",
+      "NativeNetwork",
+      "WINDOW",
+      "c2",
+      "flatten_features",
+      "m1",
+      "m2"
+    ],
+    "definition_spans": [
+      {
+        "name": "m2",
+        "start": 34,
+        "end": 34
+      },
+      {
+        "name": "m1",
+        "start": 35,
+        "end": 35
+      },
+      {
+        "name": "c2",
+        "start": 36,
+        "end": 36
+      },
+      {
+        "name": "N",
+        "start": 41,
+        "end": 41
+      },
+      {
+        "name": "DT",
+        "start": 42,
+        "end": 42
+      },
+      {
+        "name": "WINDOW",
+        "start": 43,
+        "end": 43
+      },
+      {
+        "name": "ControlledNetwork",
+        "start": 85,
+        "end": 218
+      },
+      {
+        "name": "flatten_features",
+        "start": 225,
+        "end": 250
+      },
+      {
+        "name": "NativeNetwork",
+        "start": 253,
+        "end": 391
+      }
+    ]
+  },
+  "_parallel": {
+    "source": "experiments/PREDICTION-0001/experiment.py",
+    "source_sha256": "6997f0a8d4a3d6af5912dbcdc30abd59a63c7292dea4a6a428616c45da8b2692",
+    "symbols": [
+      "ALPHA",
+      "AssociativeMemory",
+      "CUE_GAIN",
+      "Fusion",
+      "MATCH_TOLERANCE",
+      "MEMORY_INFO",
+      "N",
+      "Predictor",
+      "RETRIEVAL_STEPS",
+      "RIDGE",
+      "RateEncoder",
+      "Trinity",
+      "bipolar",
+      "familiarization_stream",
+      "make_patterns",
+      "prepare_memory"
+    ],
+    "definition_spans": [
+      {
+        "name": "N",
+        "start": 38,
+        "end": 38
+      },
+      {
+        "name": "RIDGE",
+        "start": 53,
+        "end": 53
+      },
+      {
+        "name": "ALPHA",
+        "start": 54,
+        "end": 54
+      },
+      {
+        "name": "MATCH_TOLERANCE",
+        "start": 57,
+        "end": 57
+      },
+      {
+        "name": "RETRIEVAL_STEPS",
+        "start": 58,
+        "end": 58
+      },
+      {
+        "name": "CUE_GAIN",
+        "start": 59,
+        "end": 59
+      },
+      {
+        "name": "MEMORY_INFO",
+        "start": 78,
+        "end": 78
+      },
+      {
+        "name": "bipolar",
+        "start": 85,
+        "end": 87
+      },
+      {
+        "name": "make_patterns",
+        "start": 90,
+        "end": 115
+      },
+      {
+        "name": "RateEncoder",
+        "start": 118,
+        "end": 186
+      },
+      {
+        "name": "AssociativeMemory",
+        "start": 193,
+        "end": 313
+      },
+      {
+        "name": "familiarization_stream",
+        "start": 316,
+        "end": 329
+      },
+      {
+        "name": "prepare_memory",
+        "start": 332,
+        "end": 379
+      },
+      {
+        "name": "Trinity",
+        "start": 386,
+        "end": 479
+      },
+      {
+        "name": "Fusion",
+        "start": 675,
+        "end": 721
+      },
+      {
+        "name": "Predictor",
+        "start": 728,
+        "end": 770
+      }
+    ]
+  },
+  "_perception": {
+    "source": "experiments/PREDICTION-0002/experiment.py",
+    "source_sha256": "401fe943d5cb7a0764c73db76d1b90e9598865ea00c3476d5b072623a3730000",
+    "symbols": [
+      "ALIGNMENT_THRESHOLD",
+      "DISTANCE_THRESHOLD",
+      "ERROR_EMA_RATE",
+      "ERROR_THRESHOLD",
+      "OnlinePredictor",
+      "RESET_COOLDOWN",
+      "RLS_FORGETTING",
+      "RLS_RESET_SCALE",
+      "TrinityV2",
+      "alignment",
+      "ch",
+      "gated_reconstruction",
+      "nearest_template"
+    ],
+    "definition_spans": [
+      {
+        "name": "ch",
+        "start": 34,
+        "end": 34
+      },
+      {
+        "name": "ALIGNMENT_THRESHOLD",
+        "start": 78,
+        "end": 78
+      },
+      {
+        "name": "DISTANCE_THRESHOLD",
+        "start": 79,
+        "end": 79
+      },
+      {
+        "name": "RLS_FORGETTING",
+        "start": 81,
+        "end": 81
+      },
+      {
+        "name": "RLS_RESET_SCALE",
+        "start": 82,
+        "end": 82
+      },
+      {
+        "name": "ERROR_EMA_RATE",
+        "start": 84,
+        "end": 84
+      },
+      {
+        "name": "ERROR_THRESHOLD",
+        "start": 85,
+        "end": 85
+      },
+      {
+        "name": "RESET_COOLDOWN",
+        "start": 86,
+        "end": 86
+      },
+      {
+        "name": "alignment",
+        "start": 99,
+        "end": 114
+      },
+      {
+        "name": "gated_reconstruction",
+        "start": 117,
+        "end": 139
+      },
+      {
+        "name": "nearest_template",
+        "start": 142,
+        "end": 164
+      },
+      {
+        "name": "TrinityV2",
+        "start": 171,
+        "end": 293
+      },
+      {
+        "name": "OnlinePredictor",
+        "start": 566,
+        "end": 712
+      }
+    ]
+  },
+  "_context": {
+    "source": "experiments/PREDICTION-0003/experiment.py",
+    "source_sha256": "08e23a3d81fc8366b1156ca54a84b6dd8aa40f3aa480c998467fef8cc50b7850",
+    "symbols": [
+      "ALIGNMENT",
+      "BudgetExceeded",
+      "CONTEXT_DISTANCE",
+      "K",
+      "N",
+      "RANDOM_EVENT",
+      "RuntimeBudget",
+      "alignment_batch",
+      "bipolar",
+      "ch",
+      "gate",
+      "history_features",
+      "majority",
+      "make_world",
+      "neural_features",
+      "p1",
+      "perception",
+      "rate_encode",
+      "repeated_observations",
+      "retrieve_batch"
+    ],
+    "definition_spans": [
+      {
+        "name": "p1",
+        "start": 31,
+        "end": 31
+      },
+      {
+        "name": "ch",
+        "start": 32,
+        "end": 32
+      },
+      {
+        "name": "N",
+        "start": 34,
+        "end": 34
+      },
+      {
+        "name": "K",
+        "start": 35,
+        "end": 35
+      },
+      {
+        "name": "RANDOM_EVENT",
+        "start": 38,
+        "end": 38
+      },
+      {
+        "name": "ALIGNMENT",
+        "start": 40,
+        "end": 40
+      },
+      {
+        "name": "CONTEXT_DISTANCE",
+        "start": 41,
+        "end": 41
+      },
+      {
+        "name": "BudgetExceeded",
+        "start": 89,
+        "end": 90
+      },
+      {
+        "name": "RuntimeBudget",
+        "start": 93,
+        "end": 111
+      },
+      {
+        "name": "bipolar",
+        "start": 118,
+        "end": 122
+      },
+      {
+        "name": "repeated_observations",
+        "start": 125,
+        "end": 160
+      },
+      {
+        "name": "majority",
+        "start": 163,
+        "end": 167
+      },
+      {
+        "name": "retrieve_batch",
+        "start": 174,
+        "end": 191
+      },
+      {
+        "name": "alignment_batch",
+        "start": 194,
+        "end": 217
+      },
+      {
+        "name": "gate",
+        "start": 220,
+        "end": 261
+      },
+      {
+        "name": "rate_encode",
+        "start": 268,
+        "end": 312
+      },
+      {
+        "name": "perception",
+        "start": 315,
+        "end": 374
+      },
+      {
+        "name": "make_world",
+        "start": 633,
+        "end": 672
+      },
+      {
+        "name": "neural_features",
+        "start": 679,
+        "end": 732
+      },
+      {
+        "name": "history_features",
+        "start": 735,
+        "end": 753
+      }
+    ]
+  },
+  "_synapse": {
+    "source": "experiments/PREDICTION-0003B/experiment.py",
+    "source_sha256": "72523b70529e6e63022eaa44b0e782420bcf414701dd74332cf013d984077909",
+    "symbols": [
+      "Head",
+      "PCA",
+      "ch",
+      "collect",
+      "factorized_features",
+      "feature_budget",
+      "fit_probes",
+      "make_feature_sets",
+      "p1",
+      "p2",
+      "quadratic_features"
+    ],
+    "definition_spans": [
+      {
+        "name": "p2",
+        "start": 32,
+        "end": 32
+      },
+      {
+        "name": "p1",
+        "start": 33,
+        "end": 33
+      },
+      {
+        "name": "ch",
+        "start": 34,
+        "end": 34
+      },
+      {
+        "name": "collect",
+        "start": 74,
+        "end": 155
+      },
+      {
+        "name": "Head",
+        "start": 162,
+        "end": 182
+      },
+      {
+        "name": "fit_probes",
+        "start": 185,
+        "end": 206
+      },
+      {
+        "name": "PCA",
+        "start": 243,
+        "end": 282
+      },
+      {
+        "name": "quadratic_features",
+        "start": 289,
+        "end": 295
+      },
+      {
+        "name": "factorized_features",
+        "start": 298,
+        "end": 324
+      },
+      {
+        "name": "make_feature_sets",
+        "start": 327,
+        "end": 353
+      },
+      {
+        "name": "feature_budget",
+        "start": 356,
+        "end": 361
+      }
+    ]
+  },
+  "_navigation": {
+    "source": "experiments/EDEN-0004/experiment.py",
+    "source_sha256": "1fcfefb26c5b4e082d5be98a03b84465234e359dc50839ce473075cd64d30804",
+    "symbols": [
+      "ALPHA",
+      "GAMMA",
+      "PredictiveADAM",
+      "epsilon_policy",
+      "greedy_action",
+      "normalize",
+      "td_update"
+    ],
+    "definition_spans": [
+      {
+        "name": "ALPHA",
+        "start": 35,
+        "end": 35
+      },
+      {
+        "name": "GAMMA",
+        "start": 36,
+        "end": 36
+      },
+      {
+        "name": "normalize",
+        "start": 52,
+        "end": 58
+      },
+      {
+        "name": "epsilon_policy",
+        "start": 61,
+        "end": 76
+      },
+      {
+        "name": "td_update",
+        "start": 79,
+        "end": 135
+      },
+      {
+        "name": "PredictiveADAM",
+        "start": 238,
+        "end": 417
+      },
+      {
+        "name": "greedy_action",
+        "start": 526,
+        "end": 547
+      }
+    ]
+  },
+  "_lifetime": {
+    "source": "experiments/EDEN-0005/experiment.py",
+    "source_sha256": "cceb8705f5f33169ac034f060196515d2a1dd57f6925557c9e2e8c7b8cd669bd",
+    "symbols": [
+      "EPSILON",
+      "LifetimeADAM"
+    ],
+    "definition_spans": [
+      {
+        "name": "EPSILON",
+        "start": 53,
+        "end": 53
+      },
+      {
+        "name": "LifetimeADAM",
+        "start": 113,
+        "end": 228
+      }
+    ]
+  },
+  "_physiology": {
+    "source": "experiments/EDEN-0005B/experiment.py",
+    "source_sha256": "a8cf106a0eb8d858c9058ddae0f122fe2b57131bec7f13db81409a2dc193bc40",
+    "symbols": [
+      "ADULT_STEPS",
+      "COLLISION_COST",
+      "DEATH_PENALTY",
+      "DevelopmentalWorld",
+      "FOOD_ENERGY",
+      "GAMMA",
+      "INITIAL_ENERGY",
+      "METABOLISM",
+      "SUPPORT_FLOOR",
+      "SURVIVAL_REWARD",
+      "calculate_reward",
+      "nav"
+    ],
+    "definition_spans": [
+      {
+        "name": "nav",
+        "start": 29,
+        "end": 29
+      },
+      {
+        "name": "ADULT_STEPS",
+        "start": 41,
+        "end": 41
+      },
+      {
+        "name": "INITIAL_ENERGY",
+        "start": 43,
+        "end": 43
+      },
+      {
+        "name": "SUPPORT_FLOOR",
+        "start": 44,
+        "end": 44
+      },
+      {
+        "name": "FOOD_ENERGY",
+        "start": 46,
+        "end": 46
+      },
+      {
+        "name": "METABOLISM",
+        "start": 47,
+        "end": 47
+      },
+      {
+        "name": "COLLISION_COST",
+        "start": 48,
+        "end": 48
+      },
+      {
+        "name": "GAMMA",
+        "start": 51,
+        "end": 51
+      },
+      {
+        "name": "SURVIVAL_REWARD",
+        "start": 53,
+        "end": 53
+      },
+      {
+        "name": "DEATH_PENALTY",
+        "start": 54,
+        "end": 54
+      },
+      {
+        "name": "DevelopmentalWorld",
+        "start": 72,
+        "end": 137
+      },
+      {
+        "name": "calculate_reward",
+        "start": 144,
+        "end": 215
+      }
+    ]
+  },
+  "adam": {
+    "source": "experiments/EDEN-0005C/experiment.py",
+    "source_sha256": "409ec9196947fa112c8c088f733328e3769862a1f22271e38d73e26c024b877d",
+    "symbols": [
+      "ADULT",
+      "ALPHA",
+      "GAMMA",
+      "JUVENILE",
+      "TEMPERATURE",
+      "Trial",
+      "eden5",
+      "learn",
+      "nav",
+      "policy"
+    ],
+    "definition_spans": [
+      {
+        "name": "nav",
+        "start": 29,
+        "end": 29
+      },
+      {
+        "name": "eden5",
+        "start": 30,
+        "end": 30
+      },
+      {
+        "name": "JUVENILE",
+        "start": 40,
+        "end": 40
+      },
+      {
+        "name": "ADULT",
+        "start": 41,
+        "end": 41
+      },
+      {
+        "name": "ALPHA",
+        "start": 43,
+        "end": 43
+      },
+      {
+        "name": "GAMMA",
+        "start": 44,
+        "end": 44
+      },
+      {
+        "name": "TEMPERATURE",
+        "start": 55,
+        "end": 55
+      },
+      {
+        "name": "policy",
+        "start": 64,
+        "end": 89
+      },
+      {
+        "name": "learn",
+        "start": 96,
+        "end": 134
+      },
+      {
+        "name": "Trial",
+        "start": 207,
+        "end": 466
+      }
+    ]
+  },
+  "_backbone": {
+    "source": "experiments/EDEN-0006/experiment.py",
+    "source_sha256": "b7fc1d55b1b785d331e541b96cc2417d9bb4f46f97eebbf3db9cd6df44f9b61f",
+    "symbols": [
+      "ACTIONS",
+      "Adam",
+      "GAMMA",
+      "MAX_ENERGY",
+      "N",
+      "NeuralBackbone",
+      "NeuralFeatureMap",
+      "PREDICTION_BETA",
+      "RLS_FORGETTING",
+      "SENSORS",
+      "SensoryCode",
+      "VALUE_ALPHA",
+      "WorldModel",
+      "body_features",
+      "calibrate",
+      "ch",
+      "epsilon_greedy",
+      "make_environment",
+      "observation",
+      "p1",
+      "p2",
+      "p3",
+      "terminal"
+    ],
+    "definition_spans": [
+      {
+        "name": "p3",
+        "start": 32,
+        "end": 32
+      },
+      {
+        "name": "p2",
+        "start": 33,
+        "end": 33
+      },
+      {
+        "name": "p1",
+        "start": 34,
+        "end": 34
+      },
+      {
+        "name": "ch",
+        "start": 35,
+        "end": 35
+      },
+      {
+        "name": "N",
+        "start": 37,
+        "end": 37
+      },
+      {
+        "name": "ACTIONS",
+        "start": 38,
+        "end": 38
+      },
+      {
+        "name": "SENSORS",
+        "start": 39,
+        "end": 39
+      },
+      {
+        "name": "MAX_ENERGY",
+        "start": 41,
+        "end": 41
+      },
+      {
+        "name": "GAMMA",
+        "start": 44,
+        "end": 44
+      },
+      {
+        "name": "VALUE_ALPHA",
+        "start": 45,
+        "end": 45
+      },
+      {
+        "name": "PREDICTION_BETA",
+        "start": 47,
+        "end": 47
+      },
+      {
+        "name": "RLS_FORGETTING",
+        "start": 48,
+        "end": 48
+      },
+      {
+        "name": "make_environment",
+        "start": 92,
+        "end": 97
+      },
+      {
+        "name": "observation",
+        "start": 100,
+        "end": 122
+      },
+      {
+        "name": "terminal",
+        "start": 125,
+        "end": 130
+      },
+      {
+        "name": "body_features",
+        "start": 133,
+        "end": 151
+      },
+      {
+        "name": "SensoryCode",
+        "start": 158,
+        "end": 188
+      },
+      {
+        "name": "NeuralBackbone",
+        "start": 195,
+        "end": 229
+      },
+      {
+        "name": "NeuralFeatureMap",
+        "start": 236,
+        "end": 313
+      },
+      {
+        "name": "calibrate",
+        "start": 316,
+        "end": 364
+      },
+      {
+        "name": "WorldModel",
+        "start": 371,
+        "end": 436
+      },
+      {
+        "name": "epsilon_greedy",
+        "start": 443,
+        "end": 464
+      },
+      {
+        "name": "Adam",
+        "start": 471,
+        "end": 727
+      }
+    ]
+  },
+  "aeon": {
+    "source": "experiments/EDEN-0006B/experiment.py",
+    "source_sha256": "3ddcd1fa66f19d7c0d02e151161fb0bc2d0028291f25b45abce45b24e0f11f25",
+    "symbols": [
+      "ADULT",
+      "ALPHA",
+      "FORECAST_DIM",
+      "GAMMA",
+      "JUVENILE",
+      "LAMBDA",
+      "RESIDUAL_DIM",
+      "ResidualADAM",
+      "calibrate",
+      "p1",
+      "p2",
+      "p3"
+    ],
+    "definition_spans": [
+      {
+        "name": "p3",
+        "start": 48,
+        "end": 48
+      },
+      {
+        "name": "p1",
+        "start": 49,
+        "end": 49
+      },
+      {
+        "name": "p2",
+        "start": 50,
+        "end": 50
+      },
+      {
+        "name": "JUVENILE",
+        "start": 52,
+        "end": 52
+      },
+      {
+        "name": "ADULT",
+        "start": 53,
+        "end": 53
+      },
+      {
+        "name": "ALPHA",
+        "start": 55,
+        "end": 55
+      },
+      {
+        "name": "GAMMA",
+        "start": 56,
+        "end": 56
+      },
+      {
+        "name": "LAMBDA",
+        "start": 58,
+        "end": 58
+      },
+      {
+        "name": "RESIDUAL_DIM",
+        "start": 60,
+        "end": 60
+      },
+      {
+        "name": "FORECAST_DIM",
+        "start": 61,
+        "end": 61
+      },
+      {
+        "name": "calibrate",
+        "start": 92,
+        "end": 133
+      },
+      {
+        "name": "ResidualADAM",
+        "start": 140,
+        "end": 774
+      }
+    ]
+  }
+}

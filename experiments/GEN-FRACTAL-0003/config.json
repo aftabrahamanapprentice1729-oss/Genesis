@@ -1,0 +1,63 @@
+{
+    "experiment": "GEN-FRACTAL-0003",
+    "seeds": [
+        62,
+        63,
+        64,
+        65,
+        66
+    ],
+    "sensory_experiences": [
+        [
+            91,
+            101
+        ],
+        [
+            92,
+            102
+        ]
+    ],
+    "conditions": [
+        "random_uniform",
+        "modular_uniform",
+        "fractal_uniform",
+        "fractal_hierarchical",
+        "fractal_reversed",
+        "fractal_shuffled",
+        "random_mixed",
+        "random_slow",
+        "fractal_slow"
+    ],
+    "primary_candidate": "fractal_hierarchical",
+    "neurons": 64,
+    "synapses": 512,
+    "dt_ms": 1.0,
+    "reference_tau_ms": 10.0,
+    "timescales_ms": [
+        5.0,
+        10.0,
+        20.0
+    ],
+    "stimulus_ms": 20.0,
+    "primary_lags": [
+        1,
+        2,
+        4,
+        8
+    ],
+    "all_lags": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+    ],
+    "train_length": 1000,
+    "test_length": 500,
+    "washout": 32,
+    "ridge": 0.05,
+    "charge_normalized": true,
+    "fractal_rewiring_swaps": 512
+}

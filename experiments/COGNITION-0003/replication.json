@@ -1,0 +1,22 @@
+{
+  "experiment": "COGNITION-0003",
+  "status": "deferred_pending_balanced_checkpoint_roster",
+  "reference_config": "config.json",
+  "reference_protocol": "Reuse SOPHIA stages A–E for each matched checkpoint block. Fit task readouts, calibration and penalties separately for each checkpoint and split.",
+  "independent_individuals_per_candidate": 3,
+  "task_splits": [
+    {"training_seed": 84001, "scenario_seed": 84101, "calibration_seed": 84201, "tuning_seed": 84301, "intervention_seed": 84401},
+    {"training_seed": 84002, "scenario_seed": 84102, "calibration_seed": 84202, "tuning_seed": 84302, "intervention_seed": 84402},
+    {"training_seed": 84003, "scenario_seed": 84103, "calibration_seed": 84203, "tuning_seed": 84303, "intervention_seed": 84403}
+  ],
+  "checkpoint_roster": {
+    "TRINITY-S": {"reference_brain_seed": 172, "additional_brain_seeds": [173, 174], "development": "Canonical SYNAPSE, 1200-event synthetic calibration", "additional_artifacts": []},
+    "AEON": {"reference_brain_seed": 46, "additional_brain_seeds": [42, 43], "development": "Reference AEON juvenile regimen, world 47000", "additional_artifacts": [], "alternate_artifact_set_to_verify": "experiments/DREAM-0003/results/diagnostic_replay_20261211-150606-970258/"},
+    "AEON-S2-K1": {"reference_brain_seed": 46, "additional_brain_seeds": [42, 43], "development": "Reference serial S2-K1 juvenile regimen, world 47000", "additional_artifacts": []}
+  },
+  "checkpoint_admission": "Confirm architecture, native routing, calibration and developmental regimen from local provenance. Record trusted path, SHA-256, brain seed and development-world seed for every independent individual before the first fit.",
+  "analysis_unit": "Brain checkpoint, with paired scenario groups nested within task split. Summarize across brain individuals and disclose within-split context overlap. Keep the original and new task splits distinct.",
+  "fit_budgets": [72, 144, 288, 576],
+  "fixed_horizons": [1, 2, 4, 8],
+  "primary_contrasts": ["branch versus modal at horizon 8", "matched native history versus current reset", "receding versus reliable open loop", "each neural arm versus explicit history and reservoir"]
+}

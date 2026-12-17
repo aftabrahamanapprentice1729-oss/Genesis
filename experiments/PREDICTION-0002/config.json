@@ -1,0 +1,56 @@
+{
+    "experiment": "PREDICTION-0002",
+    "architecture": "TRINITY-v0.2",
+    "seeds": [
+        152,
+        153,
+        154,
+        155,
+        156
+    ],
+    "tasks": [
+        "transition",
+        "delayed",
+        "nonlinear"
+    ],
+    "models": [
+        "CE",
+        "TRINITY_v1",
+        "TRINITY_serial",
+        "TRINITY_gated",
+        "TEMPLATE_CE",
+        "ORACLE_CE"
+    ],
+    "perception_modes": [
+        "parallel",
+        "serial",
+        "gated",
+        "template",
+        "oracle"
+    ],
+    "learners": [
+        "frozen",
+        "nlms_original",
+        "nlms_fast",
+        "rls",
+        "rls_triggered"
+    ],
+    "noise_levels": [
+        0.0,
+        0.05,
+        0.15,
+        0.25,
+        0.3
+    ],
+    "decoder_budget": 128,
+    "alignment_threshold": 0.8,
+    "distance_threshold": 0.3,
+    "rls_forgetting": 0.98,
+    "rls_reset_scale": 1.0,
+    "error_ema_rate": 0.15,
+    "error_threshold": 0.3,
+    "reset_cooldown": 30,
+    "train_trials": 600,
+    "test_trials": 300,
+    "change_at": 150
+}

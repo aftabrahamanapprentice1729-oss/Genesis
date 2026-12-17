@@ -1,0 +1,42 @@
+{
+    "experiment": "GEN-FRACTAL-0001",
+    "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+    ],
+    "neurons": 64,
+    "excitatory_neurons": 48,
+    "inhibitory_neurons": 16,
+    "recurrent_synapses": 512,
+    "branching_factor": 4,
+    "hierarchy_depth": 3,
+    "fractal_scaling_ratio": 0.3333333333333333,
+    "dt_ms": 1.0,
+    "stimulus_duration_ms": 20.0,
+    "train_stimuli": 1000,
+    "test_stimuli": 500,
+    "washout_stimuli": 32,
+    "lags": [
+        0,
+        1,
+        2,
+        4,
+        8
+    ],
+    "ridge": 0.05,
+    "base_current": 0.08,
+    "stimulus_current": 0.28,
+    "excitatory_weight": 0.12,
+    "inhibitory_weight": -0.3,
+    "conditions": [
+        "random",
+        "spatial",
+        "modular",
+        "fractal",
+        "nonrecurrent"
+    ],
+    "recurrent_plasticity": false
+}

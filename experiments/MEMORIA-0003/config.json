@@ -1,0 +1,59 @@
+{
+    "experiment": "MEMORIA-0003",
+    "neurons": 64,
+    "seeds": [
+        112,
+        113,
+        114,
+        115,
+        116
+    ],
+    "dt_ms": 1.0,
+    "systems": {
+        "EQUINOX-S63": [
+            "EQUINOX",
+            63
+        ],
+        "EQUINOX-S32": [
+            "EQUINOX",
+            32
+        ],
+        "RATE-S63": [
+            "RATE",
+            63
+        ]
+    },
+    "families": [
+        "random",
+        "correlated"
+    ],
+    "regimes": [
+        "persistent",
+        "overlap"
+    ],
+    "policies": [
+        "selective",
+        "stable",
+        "always",
+        "yoked",
+        "oracle",
+        "frozen"
+    ],
+    "novelty_threshold": 0.2,
+    "stable_changed_bits": 4,
+    "stream_memory_gain": 0.025,
+    "weight_limit": 2.0,
+    "erasures": [
+        0.5,
+        0.75
+    ],
+    "cue_repeats": 2,
+    "recurring_patterns": 16,
+    "transient_patterns": 48,
+    "unseen_patterns": 16,
+    "environmental_phases": 2,
+    "continuous_neural_state": true,
+    "feedback_during_encoding": true,
+    "total_lifetime_runs": 360,
+    "fast_backbone_plasticity": false
+}

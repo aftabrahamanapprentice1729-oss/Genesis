@@ -1,0 +1,47 @@
+{
+    "experiment": "MEMORIA-0001",
+    "architectures": {
+        "NEXUS": "NEXUS",
+        "EQUINOX": "PHASE_mean",
+        "PHASE_active": "PHASE_active_uncoupled"
+    },
+    "seeds": [
+        92,
+        93,
+        94,
+        95,
+        96
+    ],
+    "neurons": 64,
+    "loads": [
+        1,
+        4,
+        8
+    ],
+    "erasures": [
+        0.5,
+        0.75
+    ],
+    "budgets": [
+        "sparse",
+        "dense"
+    ],
+    "controls": [
+        "learned",
+        "untrained",
+        "wrong_memory"
+    ],
+    "cue_repeats": 2,
+    "dt_ms": 1.0,
+    "window_ms": 100,
+    "recall_cycles": 5,
+    "release_cycles": 3,
+    "memory_gain": 0.28,
+    "low_current": 0.08,
+    "high_current": 0.36,
+    "release_tonic_current": 0.22,
+    "calibration_patterns": 32,
+    "validation_patterns": 16,
+    "fast_backbone_plasticity": false,
+    "associative_plasticity": true
+}

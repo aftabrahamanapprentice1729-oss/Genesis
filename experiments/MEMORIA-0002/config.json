@@ -1,0 +1,59 @@
+{
+    "experiment": "MEMORIA-0002",
+    "neurons": 64,
+    "seeds": [
+        102,
+        103,
+        104,
+        105,
+        106
+    ],
+    "loads": [
+        1,
+        4,
+        8,
+        16,
+        24,
+        32
+    ],
+    "degrees": [
+        8,
+        16,
+        32,
+        63
+    ],
+    "rules": [
+        "hebb",
+        "storkey"
+    ],
+    "families": [
+        "random",
+        "correlated"
+    ],
+    "erasures": [
+        0.5,
+        0.75
+    ],
+    "architectures": {
+        "EQUINOX": "PHASE_mean",
+        "EQUINOX_uncoupled": "MEMORIA_EQ_UNCOUPLED",
+        "LINEAR_coupled": "MEMORIA_LINEAR_COUPLED",
+        "LINEAR_uncoupled": "MEMORIA_LINEAR_UNCOUPLED",
+        "RATE": null
+    },
+    "controls": [
+        "learned",
+        "untrained",
+        "wrong_memory"
+    ],
+    "dt_ms": 1.0,
+    "rate_tau_ms": 20.0,
+    "feedback_noise_std": 0.1,
+    "memory_gain": 0.28,
+    "continuous_encoding": true,
+    "fast_backbone_plasticity": false,
+    "learning_windows_explicit": true,
+    "associative_weight_clipping": false,
+    "main_condition_batches": 960,
+    "cues_per_pattern_per_erasure": 1
+}
