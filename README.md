@@ -50,3 +50,7 @@ Verify the release assets with `sha256sum -c SHA256SUMS` where downloaded. Extra
 ## Licenses
 
 Original software source is [MIT licensed](LICENSE). Original research documentation, data, results, and all eleven RELEASE-0001 checkpoints are [CC BY 4.0](LICENSE-DATA.md).
+
+## Project author
+
+Created by Mir Aftab Rahaman (Jackwardveni).
